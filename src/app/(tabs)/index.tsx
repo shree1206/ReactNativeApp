@@ -1,24 +1,24 @@
-import { Text, TouchableOpacity, View } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
+import { View } from "react-native";
+import AppText from "../../../components/ui/AppText";
 
 export default function HomeScreen() {
   return (
-    <SafeAreaView className="flex-1 bg-[#f5f6fa]">
-      <View className="flex-1 items-center justify-center p-5">
-        <Text className="text-[28px] font-bold text-[#172554]">
-          Welcome to MyApp
-        </Text>
+    <View className="flex-1 items-center justify-center bg-background">
+      <AppText variant="heading">
+        My Business App
+      </AppText>
 
-        <Text className="mt-2.5 text-base text-[#64748b]">
-          My first React Native application
-        </Text>
+      <AppText variant="subheading">
+        My Business App
+      </AppText>
 
-        <TouchableOpacity className="mt-[25px] rounded-[10px] bg-[#2563eb] px-[35px] py-[14px]">
-          <Text className="text-base font-bold text-white">
-            Get Started
-          </Text>
-        </TouchableOpacity>
-      </View>
-    </SafeAreaView>
+      <AppText variant="body">
+        My Business App
+      </AppText>
+
+      <AppText variant="caption">
+        My Business App
+      </AppText>
+    </View>
   );
 }
