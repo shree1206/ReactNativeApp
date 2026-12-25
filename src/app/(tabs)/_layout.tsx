@@ -4,6 +4,7 @@ import { Ionicons } from '@expo/vector-icons';
 export default function TabLayout() {
     return (
         <Tabs
+            backBehavior="fullHistory"
             screenOptions={{
                 headerShown: false,
                 tabBarActiveTintColor: '#2563EB',
